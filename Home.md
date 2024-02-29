@@ -14,7 +14,7 @@ git checkout ci; git merge main; git checkout -b feat/<somename>
 
 3. Finish your code and test
 ```
-python test
+bash test.sh
 ```
 
 4. Verify syntax changes
@@ -27,4 +27,4 @@ bash format.sh
 git add .; git commit -am "reason of commit"; git push
 ```
 
-6. Go to GitHub and raise a PR against the CI branch of the main repository
+6. Go to GitHub and raise a PR against the CI branch
